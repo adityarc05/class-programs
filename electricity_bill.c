@@ -1,8 +1,10 @@
 #include<stdio.h>
+#include<string.h>
 
 void main(){
-    int i, j, n, n_a, watt[50], time, p_kw, units, days, total_amount;
-    char app[50][50], month;
+    int i, j, n, n_a, watt[50], time,  days, month;
+    char app[50][50];
+    float  p_kw, units, total_amount;
     printf("Enter the number of appliance : ");
     scanf("%d", &n);
 
@@ -31,26 +33,34 @@ void main(){
         case 10:
         case 12:
         days = 31;
+        break;
         default:
         days = 30;
         break;
     }
-    int unit_month = units *days;
+    float unit_month = units *days;
     if (unit_month < 100 ){
-        total_amount = (unit_month*4) + 150;
+        total_amount = (unit_month*4) ;
     }
     else if(unit_month >= 100 && unit_month < 200){
-        total_amount = ((100 * 4) + ((unit_month-100)*5))+150;
+        total_amount = ((100 * 4) + ((unit_month-100)*5));
     }
     else if(unit_month >= 200 && unit_month < 300){
-        total_amount = ((100 * 4) + (100 * 5) +  ((unit_month-200)*5.5))+150;
+        total_amount = ((100 * 4) + (100 * 5) +  ((unit_month-200)*5.5));
     }
     else if(unit_month >= 300){
-        total_amount = ((100 * 4) + (100 * 5) + (100 * 5.5) + ((unit_month-300)*6))+150;
+        total_amount = ((100 * 4) + (100 * 5) + (100 * 5.5) + ((unit_month-300)*6));
     }
+    total_amount += 150;
+    
+    printf("\n\n\n");
+    printf("________BILL________\n");
     for (i = 0; i < n; i++){
         printf("%s : %d WATT\n", app[i], watt[i]);
     }
     printf("------------------------------------\n");
-    printf("Total Amount : %d", total_amount);
+    printf("Daily unit count : %d\n", units);
+    printf("No of days in selected month  : %d\n", month);
+    printf("Fixed Amount : %d\n", f_charge);
+    printf("Total Amount : %0.2f\n", total_amount);
 }
