@@ -6,6 +6,8 @@ void main(){
     printf("Enter the numebr of students :  ");
     scanf("%d", &n);
     for(i = 0; i < n; i++){
+        printf("Enter the ISN of %d student : ");
+        scanf("%d", &isn[i]);
         printf("Enter the name of %d student : ", i+1);
         scanf("%s", name[i]);
         printf("Enter the age : ");
