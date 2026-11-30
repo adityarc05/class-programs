@@ -24,6 +24,7 @@ void main(){
             m3[i][j] = m1[i][j] + m2[i][j];
         }
     }
+    printf("Matrix Addition : \n");
     for(i = 0; i< m; i++){
         for(j = 0 ; j < n; j++){
             printf("%d\t", m3[i][j]);
