@@ -37,6 +37,9 @@ void main(){
         case 12:
         days = 31;
         break;
+        case 2:
+        days = 28;
+        break;
         default:
         days = 30;
         break;
