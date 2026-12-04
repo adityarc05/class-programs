@@ -37,7 +37,7 @@ void main(){
         scanf("%d", &key);
     res = search(a, key, n);
     if(res != -1){
-        printf("Found at position %d", res);
+        printf("Found at position %d", res+1);
     }
     else{
         printf("Element not found");
