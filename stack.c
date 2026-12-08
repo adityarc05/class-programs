@@ -36,7 +36,7 @@ void main(){
 }
 
 void push(int a, int b[], int n){
-    int i;
+    
     b[n] = a;
     n++;
 }
