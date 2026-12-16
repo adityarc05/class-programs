@@ -13,7 +13,7 @@ void main(){
             printf("%d\t", j);
             
         }
-        \
+        
         printf("\n");
     }
 }
