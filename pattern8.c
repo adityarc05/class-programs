@@ -10,12 +10,7 @@ void main(){
         for (j = i ; j>= 1; j--){
             printf("%d\t", j);            
         }
-        for (k = n-1; k >=0; k--){
-            printf("\t");
-        }
-        for (k = n-1; k >=0; k--){
-            printf("\t");
-        }
+        for (k = n; k )
         for (j = 1; j <= i; j++) {
             printf("%d\t", j);
         }
