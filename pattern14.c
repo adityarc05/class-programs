@@ -14,3 +14,9 @@ void main(){
         printf("\n");
     }
 }
+
+// Enter the number of rows : 5
+//         *       *       *       *       *       *       *
+//                 *       *       *       *       *
+//                         *       *       *
+//                                 *
