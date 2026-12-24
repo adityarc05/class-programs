@@ -28,7 +28,7 @@ void main(){
         }
     }
     if (f == 1){
-        printf("Elemeent found at position %d", m);
+        printf("Elemeent found at position %d", m+1);
     }
     else{
         printf("Element not found");
