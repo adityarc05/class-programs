@@ -15,8 +15,6 @@ void main(){
     p2 = &b;
     swap_ref(p1 , p2);
     printf("Swapping by passing addres (call by reference) : %d %d", a, b );
-
-
 }
 
 void swap_value(int a, int b){
